@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SHOP - Boutique e-commerce moderne avec produits tendance et services premium." />
+    <title>SHOP | E-commerce Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/animation.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader-spinner"></div>
+    </div>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Retour en haut"><i class="fas fa-arrow-up"></i></button>
+    <a href="https://wa.me/52918861" class="whatsapp-float" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <header class="header" id="top">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">SHOP-Slah</a>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html" class="active">Accueil</a>
+          <a href="about.html">About</a>
+          <a href="produit.html">Produits</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-btn" aria-label="Recherche"><i class="fas fa-search"></i></button>
+          <button class="icon-btn" aria-label="Panier"><i class="fas fa-shopping-bag"></i></button>
+          <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Changer le thème"><i class="fas fa-moon"></i></button>
+          <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+          <div class="hero-text" data-aos="fade-right">
+            <span class="eyebrow">Nouveautés 2026</span>
+            <h1>Élevez votre style avec SHOP</h1>
+            <p>Découvrez des collections premium mêlant mode, technologie et accessoires pour un quotidien élégant et performant.</p>
+            <div class="hero-actions">
+              <a href="produit.html" class="btn btn-primary">Shop Now</a>
+              <a href="about.html" class="btn btn-secondary">En savoir plus</a>
+            </div>
+            <div class="hero-stats">
+              <div><strong>50K+</strong><span>Clients satisfaits</span></div>
+              <div><strong>24/7</strong><span>Support</span></div>
+              <div><strong>98%</strong><span>Livraison rapide</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" data-aos="fade-up">
+        <div class="section-heading">
+          <span class="eyebrow">Produits populaires</span>
+          <h2>Des incontournables à découvrir</h2>
+        </div>
+        <div class="product-grid" id="featuredProducts"></div>
+      </section>
+
+      <section class="section promo-banner container" data-aos="zoom-in">
+        <div>
+          <span class="eyebrow">Offre du moment</span>
+          <h2>Jusqu’à -40% sur la sélection été</h2>
+          <p>Profitez d’une remise exclusive sur les articles tendance et les gadgets premium.</p>
+        </div>
+        <a href="produit.html" class="btn btn-primary">Voir les promos</a>
+      </section>
+
+      <section class="section container services-section">
+        <div class="section-heading" data-aos="fade-up">
+          <span class="eyebrow">Nos services</span>
+          <h2>Une expérience d’achat premium</h2>
+        </div>
+        <div class="services-grid">
+          <article class="card service-card" data-aos="fade-up">
+            <i class="fas fa-truck-fast"></i>
+            <h3>Livraison rapide</h3>
+            <p>Expédition express partout avec suivi en temps réel.</p>
+          </article>
+          <article class="card service-card" data-aos="fade-up" data-aos-delay="100">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Paiement sécurisé</h3>
+            <p>Transactions protégées avec chiffrement SSL avancé.</p>
+          </article>
+          <article class="card service-card" data-aos="fade-up" data-aos-delay="200">
+            <i class="fas fa-headset"></i>
+            <h3>Support dédié</h3>
+            <p>Une assistance experte disponible à chaque étape.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container stats-counter-section">
+        <div class="stats-grid counters" data-aos="fade-up">
+          <div><strong class="counter-value" data-target="12000">0</strong><span>Commandes livrées</span></div>
+          <div><strong class="counter-value" data-target="98">0</strong><span>% satisfaction</span></div>
+          <div><strong class="counter-value" data-target="300">0</strong><span>Marques partenaires</span></div>
+          <div><strong class="counter-value" data-target="24">0</strong><span>h/24 support</span></div>
+        </div>
+      </section>
+
+      <section class="section container testimonials-section">
+        <div class="section-heading" data-aos="fade-up">
+          <span class="eyebrow">Témoignages</span>
+          <h2>Ce que disent nos clients</h2>
+        </div>
+        <div class="testimonials-grid">
+          <article class="card testimonial-card" data-aos="fade-up">
+            <p>“Un site magnifique, des produits de qualité et une livraison irréprochable.”</p>
+            <h4>Amine K.</h4>
+          </article>
+          <article class="card testimonial-card" data-aos="fade-up" data-aos-delay="100">
+            <p>“La sélection est incroyable et le service client est au top.”</p>
+            <h4>Sara B.</h4>
+          </article>
+          <article class="card testimonial-card" data-aos="fade-up" data-aos-delay="200">
+            <p>“J’ai trouvé exactement ce que je cherchais avec un design très premium.”</p>
+            <h4>Yanis T.</h4>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container reason-section">
+        <div class="reason-grid">
+          <div data-aos="fade-right">
+            <span class="eyebrow">Pourquoi nous choisir</span>
+            <h2>Une boutique pensée pour un shopping moderne</h2>
+            <p>Nous combinons innovation, qualité et design pour vous offrir une expérience e-commerce exceptionnelle.</p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check-circle"></i> Produits sélectionnés avec soin</li>
+              <li><i class="fas fa-check-circle"></i> Offres exclusives toute l’année</li>
+              <li><i class="fas fa-check-circle"></i> Expérience mobile fluide</li>
+            </ul>
+          </div>
+          <div class="card reason-card" data-aos="fade-left">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80" alt="Produits premium SHOP" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section container faq-section">
+        <div class="section-heading" data-aos="fade-up">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions fréquentes</h2>
+        </div>
+        <div class="faq-list">
+          <article class="card faq-item" data-aos="fade-up">
+            <button class="faq-question">Quels sont les délais de livraison ?<i class="fas fa-plus"></i></button>
+            <div class="faq-answer"><p>Nos livraisons sont généralement traitées en 24 à 48 heures, selon votre zone.</p></div>
+          </article>
+          <article class="card faq-item" data-aos="fade-up" data-aos-delay="100">
+            <button class="faq-question">Proposez-vous des retours ?<i class="fas fa-plus"></i></button>
+            <div class="faq-answer"><p>Oui, nous acceptons les retours sous 14 jours après réception du colis.</p></div>
+          </article>
+          <article class="card faq-item" data-aos="fade-up" data-aos-delay="200">
+            <button class="faq-question">Comment suivre ma commande ?<i class="fas fa-plus"></i></button>
+            <div class="faq-answer"><p>Vous recevrez un email de suivi avec un lien de traçage en temps réel.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section newsletter-section" data-aos="fade-up">
+        <div class="container newsletter-box">
+          <h2>Recevez nos meilleures offres</h2>
+          <p>Abonnez-vous à la newsletter pour ne rien manquer.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Votre email" required />
+            <button type="submit" class="btn btn-primary">S’inscrire</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a href="index.html" class="logo">SHOP</a>
+          <p>Votre destination premium pour des produits modernes, élégants et performants.</p>
+        </div>
+        <div>
+          <h3>Liens rapides</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="produit.html">Produits</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><i class="fas fa-phone"></i> 52918861</li>
+            <li><i class="fas fa-location-dot"></i> 1050 Rue Khaouarezmi</li>
+            <li><i class="fas fa-envelope"></i> bentakour.celliom@br.com</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Suivez-nous</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 SHOP. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

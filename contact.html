@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | SHOP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/animation.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader-spinner"></div>
+    </div>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Retour en haut"><i class="fas fa-arrow-up"></i></button>
+    <a href="https://wa.me/52918861" class="whatsapp-float" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <header class="header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo">SHOP</a>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="produit.html">Produits</a>
+          <a href="contact.html" class="active">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-btn" aria-label="Recherche"><i class="fas fa-search"></i></button>
+          <button class="icon-btn" aria-label="Panier"><i class="fas fa-shopping-bag"></i></button>
+          <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Contactez-nous</span>
+          <h1>Nous sommes à votre disposition</h1>
+        </div>
+      </section>
+
+      <section class="section container contact-section">
+        <div class="contact-grid">
+          <form class="card contact-form" id="contactForm" novalidate data-aos="fade-right">
+            <h2>Envoyer un message</h2>
+            <div class="form-row">
+              <input type="text" id="firstName" placeholder="Prénom" required />
+              <input type="text" id="lastName" placeholder="Nom" required />
+            </div>
+            <div class="form-row">
+              <input type="email" id="email" placeholder="Email" required />
+              <input type="tel" id="phone" placeholder="Téléphone" required />
+            </div>
+            <input type="text" id="subject" placeholder="Sujet" required />
+            <textarea id="message" rows="6" placeholder="Votre message" required></textarea>
+            <button type="submit" class="btn btn-primary">Envoyer</button>
+            <p class="form-message" id="formMessage"></p>
+          </form>
+
+          <div class="card contact-info" data-aos="fade-left">
+            <h2>Informations</h2>
+            <ul>
+              <li><i class="fas fa-phone"></i><span>Téléphone : 52918861</span></li>
+              <li><i class="fas fa-location-dot"></i><span>Adresse : 1050 Rue Khaouarezmi</span></li>
+              <li><i class="fas fa-envelope"></i><span>Email : bentakour.celliom@br.com</span></li>
+            </ul>
+            <div class="map-box">
+              <iframe src="https://www.google.com/maps?q=1050%20Rue%20Khaouarezmi&output=embed" loading="lazy" title="Carte SHOP"></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a href="index.html" class="logo">SHOP</a>
+          <p>Votre destination premium pour des produits modernes, élégants et performants.</p>
+        </div>
+        <div>
+          <h3>Liens rapides</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="produit.html">Produits</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><i class="fas fa-phone"></i> 52918861</li>
+            <li><i class="fas fa-location-dot"></i> 1050 Rue Khaouarezmi</li>
+            <li><i class="fas fa-envelope"></i> bentakour.celliom@br.com</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Suivez-nous</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 SHOP. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

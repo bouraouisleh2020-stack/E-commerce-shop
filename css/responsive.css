@@ -1,0 +1,45 @@
+.mobile-only { display:none; }
+
+@media (max-width: 992px) {
+  .product-grid, .services-grid, .testimonials-grid, .team-grid, .footer-grid, .contact-grid, .reason-grid, .about-grid, .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .promo-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .hamburger { display:flex; }
+  .nav-links {
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: rgba(255,255,255,0.97);
+    flex-direction: column;
+    padding: 1rem;
+    box-shadow: var(--shadow);
+    transform: translateY(-150%);
+    transition: transform 0.3s ease;
+  }
+  .nav-links.open { transform: translateY(0); }
+
+  .product-grid, .services-grid, .testimonials-grid, .team-grid, .footer-grid, .contact-grid, .reason-grid, .about-grid, .stats-grid, .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .hero { min-height: 84vh; }
+  .hero-stats { flex-direction: column; }
+  .newsletter-form, .shop-controls { flex-direction: column; }
+  .shop-controls select { width: 100%; }
+}
+
+@media (max-width: 480px) {
+  .navbar { min-height: 68px; }
+  .hero h1 { font-size: 2rem; }
+  .section { padding: 4rem 0; }
+  .promo-banner, .newsletter-box { padding: 1.5rem; }
+}
